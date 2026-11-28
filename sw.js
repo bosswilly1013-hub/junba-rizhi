@@ -1,4 +1,4 @@
-const CACHE = "zhunba-v3";
+const CACHE = "zhunba-v4";
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();
