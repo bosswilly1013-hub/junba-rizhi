@@ -1,7 +1,7 @@
 {
-  "name": "準爸日誌",
-  "short_name": "準爸日誌",
-  "description": "給準爸爸的孕期陪伴：記下產檢、照顧她，陪原創小寶寶長大。",
+  "name": "豆豆日誌",
+  "short_name": "豆豆日誌",
+  "description": "給懷孕的人，也給一起照顧的人。記下產檢、身體和想說的話。",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
