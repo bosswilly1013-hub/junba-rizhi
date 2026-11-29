@@ -1,4 +1,4 @@
-const CACHE = "zhunba-v9";
+const CACHE = "zhunba-v10";
 
 const SHELL = [
   "./",
