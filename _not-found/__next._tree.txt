@@ -1,5 +1,5 @@
-:HL["./_next/static/chunks/0h7s0gbv_xwp5.css","style"]
+:HL["./_next/static/chunks/0zya1ei4p6v84.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Nunito:wght@600;700;800&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"sYLpYht0sCGkp980HNpnz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"pUjqj7glb0r8pS1FFdmv9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
