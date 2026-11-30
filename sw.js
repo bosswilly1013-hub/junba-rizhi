@@ -1,4 +1,4 @@
-const CACHE = "zhunba-v19c";
+const CACHE = "zhunba-v20c";
 
 const SHELL = [
   "./",
@@ -42,7 +42,7 @@ self.addEventListener("activate", (event) => {
 });
 
 async function fromCache(req) {
-  const cached = await caches.match(req);
+  const cached = await caches.match(req, { ignoreSearch: true });
   if (cached) return cached;
   if (req.mode === "navigate") {
     const home =
