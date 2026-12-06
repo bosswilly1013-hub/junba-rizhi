@@ -1,0 +1,11 @@
+肉丸體（にくまるフォント / 07NikumaruFont）
+Source: フロップデザイン (flopdesign) on BOOTH
+https://flopdesign.booth.pm/items/4571432
+
+The font follows the M+ FONTS license bundled with the download
+(mplus-TESTFLIGHT-058). The English text is Mplus-LICENSE_E.txt
+and the Japanese text is Mplus-LICENSE_J.txt.
+
+This app ships a subset (woff2) of the glyphs used on the pregnancy
+countdown card. U+7522 產 is not in Nikumaru; that character falls
+back to DouDou Marker.

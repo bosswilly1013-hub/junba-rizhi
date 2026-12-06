@@ -1,4 +1,4 @@
-const CACHE = "zhunba-v27p";
+const CACHE = "zhunba-v27q";
 
 const SHELL = [
   "./",
@@ -8,7 +8,11 @@ const SHELL = [
   "./icon-192.png",
   "./icon-512.png",
   "./apple-touch-icon.png",
-  "./_next/static/media/DouDouMarker-countdown.28k5kf8y7ikx9.woff2",
+  "./_next/static/media/Nikumaru-countdown.1-l1hrov52ofw.woff2",
+  "./_next/static/media/DouDouMarker-countdown.1nmf0zwn83yqr.woff2",
+  "./fonts/Mplus-LICENSE_E.txt",
+  "./fonts/Mplus-LICENSE_J.txt",
+  "./fonts/Nikumaru-SOURCE.txt",
   "./fonts/OFL-DouDouMarker.txt",
   ...Array.from({ length: 12 }, (_, index) => `./baby/form${String(index + 1).padStart(2, "0")}.png`),
   ...Array.from({ length: 12 }, (_, index) => `./baby/form${String(index + 1).padStart(2, "0")}.webp`),
