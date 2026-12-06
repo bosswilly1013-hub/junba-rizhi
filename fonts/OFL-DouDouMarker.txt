@@ -1,4 +1,9 @@
-Copyright 2020 The Mochiypop Project Authors (https://github.com/fontdasu/Mochiypop)
+DouDou Marker
+Copyright 2026 DouDou Marker.
+A derivative of Xiaolai (小賴字體), which is licensed under the SIL Open Font License 1.1
+and is itself derived from Seto Font and Naikai Font, also under OFL 1.1.
+Reserved names of the source fonts (Xiaolai, 小賴, 小瀨, Kose, and others) are not used.
+This derivative is also licensed under the SIL Open Font License, Version 1.1.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
