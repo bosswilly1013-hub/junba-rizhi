@@ -1,0 +1,10 @@
+Mochiy Pop One
+Copyright 2020 The MochiyPop Project Authors (https://github.com/fontdasu/Mochiypop)
+
+Licensed under the SIL Open Font License, Version 1.1.
+The license text is OFL-MochiyPopOne-1.1.txt in this directory.
+
+The countdown card uses a subset of MochiyPopOne-Regular containing only
+還有天見面孕週預產期, digits 0–9, the slash, and space.
+The original font names are kept. A same-color stroke of 0.04em is applied
+in CSS so the stem is about as heavy as the countdown-font spec.
