@@ -1,4 +1,4 @@
-const CACHE = "zhunba-v25z";
+const CACHE = "zhunba-v26h";
 
 const SHELL = [
   "./",
@@ -62,7 +62,6 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.endsWith("sync-config.json")) return;
   event.respondWith(
     fetch(req)
       .then((res) => {
